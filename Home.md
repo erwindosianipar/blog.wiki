@@ -1,10 +1,16 @@
 ## Alert
-
 ``` bash
 # color: default, primary, secondary, success, warning, danger
 <alert color="default">
 Alert message
 </alert>
+```
+
+## Card
+``` bash
+<card title="Card title">
+Card content
+</card>
 ```
 
 ## Note
@@ -14,14 +20,14 @@ Main message
 </note>
 ```
 
+## Persons
+``` bash
+<persons>John Appleseed, Jane Android</persons>
+```
+
 ## User
 ``` bash
 <user description="Software Engineer">
 John Appleseed
 </user>
-```
-
-## Persons
-``` bash
-<persons>John Appleseed, Jane Android</persons>
 ```
