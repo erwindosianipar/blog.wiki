@@ -13,6 +13,11 @@ Card content
 </card>
 ```
 
+## Chip
+``` bash
+<chip>Just a chip</chip >
+```
+
 ## Note
 ``` bash
 <note quote="Quote message">
