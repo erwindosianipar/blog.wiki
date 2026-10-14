@@ -18,6 +18,13 @@ Card content
 <chip>Just a chip</chip >
 ```
 
+## Grid
+``` bash
+<grid>
+# elements
+</grid>
+```
+
 ## Note
 ``` bash
 <note quote="Quote message">
